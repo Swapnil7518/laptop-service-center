@@ -8,7 +8,7 @@ export default function WhatsAppButton() {
       className="whatsapp-btn"
     >
   {/* 💬  */}
-      <img src={whatsappIcon} alt="" width={"80px"} />
+      <img src={whatsappIcon} alt="WhatsApp"  className="whatsapp-icon"/>
     </a>
   );
 }
