@@ -1,3 +1,4 @@
+import whatsappIcon from "../assets/whatsapp.png"
 export default function WhatsAppButton() {
   return (
     <a
@@ -6,8 +7,8 @@ export default function WhatsAppButton() {
       rel="noopener noreferrer"
       className="whatsapp-btn"
     >
-      {/* 💬 */}
-      <img src="src/assets/whatsapp.png" alt="" width={"80px"} />
+  {/* 💬  */}
+      <img src={whatsappIcon} alt="" width={"80px"} />
     </a>
   );
 }
